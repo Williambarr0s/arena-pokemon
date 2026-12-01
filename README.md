@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Arena Pokémon 3v3
 
 ## Integrantes
@@ -237,3 +238,7 @@ python -m unittest -v
 ```
 
 Os testes verificam o carregamento da Pokédex, troca de Pokémon e uso de poção.
+=======
+# arena-pokemon
+Sistema de arena Pokémon desenvolvido em Python
+>>>>>>> d139298c7c12ee39afe4babc8054eff3adddfd03
