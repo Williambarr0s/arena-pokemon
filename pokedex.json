@@ -1,0 +1,12 @@
+[
+  {"nome":"Bulbasaur","tipo":"PLANTA","hp_maximo":120,"golpes":[{"nome":"Folha Navalha","dano":22,"precisao":95},{"nome":"Chicote de Vinha","dano":18,"precisao":100},{"nome":"Pó do Sono","dano":12,"precisao":85},{"nome":"Raio Solar","dano":30,"precisao":75}]},
+  {"nome":"Charmander","tipo":"FOGO","hp_maximo":110,"golpes":[{"nome":"Brasa","dano":22,"precisao":95},{"nome":"Garra de Dragão","dano":25,"precisao":90},{"nome":"Presas de Fogo","dano":20,"precisao":100},{"nome":"Lança-Chamas","dano":32,"precisao":75}]},
+  {"nome":"Squirtle","tipo":"AGUA","hp_maximo":125,"golpes":[{"nome":"Jato de Água","dano":22,"precisao":95},{"nome":"Mordida","dano":20,"precisao":100},{"nome":"Bolha","dano":18,"precisao":100},{"nome":"Hidro Bomba","dano":34,"precisao":70}]},
+  {"nome":"Pikachu","tipo":"ELETRICO","hp_maximo":100,"golpes":[{"nome":"Choque do Trovão","dano":24,"precisao":95},{"nome":"Ataque Rápido","dano":18,"precisao":100},{"nome":"Faísca","dano":22,"precisao":100},{"nome":"Trovão","dano":38,"precisao":65}]},
+  {"nome":"Geodude","tipo":"PEDRA","hp_maximo":140,"golpes":[{"nome":"Arremesso de Pedra","dano":23,"precisao":90},{"nome":"Investida","dano":20,"precisao":100},{"nome":"Abalo Sísmico","dano":28,"precisao":80},{"nome":"Avalanche","dano":35,"precisao":70}]},
+  {"nome":"Gastly","tipo":"FANTASMA","hp_maximo":95,"golpes":[{"nome":"Lambida","dano":20,"precisao":100},{"nome":"Bola Sombria","dano":28,"precisao":85},{"nome":"Névoa","dano":15,"precisao":100},{"nome":"Pesadelo","dano":34,"precisao":70}]},
+  {"nome":"Eevee","tipo":"NORMAL","hp_maximo":115,"golpes":[{"nome":"Investida","dano":20,"precisao":100},{"nome":"Mordida","dano":23,"precisao":95},{"nome":"Ataque de Areia","dano":14,"precisao":100},{"nome":"Último Recurso","dano":32,"precisao":80}]},
+  {"nome":"Jigglypuff","tipo":"NORMAL","hp_maximo":130,"golpes":[{"nome":"Pound","dano":18,"precisao":100},{"nome":"Voz Encantadora","dano":25,"precisao":95},{"nome":"Canção","dano":12,"precisao":85},{"nome":"Duplo Tapa","dano":30,"precisao":75}]},
+  {"nome":"Psyduck","tipo":"AGUA","hp_maximo":118,"golpes":[{"nome":"Confusão","dano":22,"precisao":95},{"nome":"Jato de Água","dano":20,"precisao":100},{"nome":"Cabeçada","dano":24,"precisao":90},{"nome":"Hidro Bomba","dano":35,"precisao":70}]},
+  {"nome":"Mankey","tipo":"LUTADOR","hp_maximo":108,"golpes":[{"nome":"Karate Chop","dano":24,"precisao":95},{"nome":"Chute Baixo","dano":22,"precisao":100},{"nome":"Fúria","dano":19,"precisao":100},{"nome":"Golpe de Raiva","dano":34,"precisao":75}]}
+]
